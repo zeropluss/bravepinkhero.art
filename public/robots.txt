@@ -12,3 +12,15 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+# Allow specific directories
+Allow: /public/
+Allow: /articles/
+
+# Disallow private directories  
+Disallow: /src/
+Disallow: /node_modules/
+Disallow: /.git/
+
+# Sitemap location
+Sitemap: https://bravepinkhero.art/sitemap.xml
